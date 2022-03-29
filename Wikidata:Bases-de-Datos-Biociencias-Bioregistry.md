@@ -17,9 +17,14 @@
 
 ### **Elementos[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/Bioregistry&veaction=edit&section=4) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/Bioregistry&action=edit&section=4)]**
 
-[https://www.wikidata.org/wiki/Q109302681](https://www.wikidata.org/wiki/Q109302681)
+* https://www.wikidata.org/wiki/Q1916557	medical database - Wikidata
+* https://www.wikidata.org/wiki/Q324254	Ontología
+* 	Harramienta
 
 ### **Propiedades[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/Bioregistry&veaction=edit&section=5) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/Bioregistry&action=edit&section=5)]**
+
+* Property:P4793	identifiers.org prefix
+* Property:P3289	Cellosaurus ID
 
 Propiedad que se agrega solo si el elemento la tiene.
 
