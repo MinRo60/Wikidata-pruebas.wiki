@@ -50,7 +50,12 @@ En idioma generalmente usamos **en** para inglés y **es** para español
 
 ### 3. Quick statements[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&veaction=edit&section=5) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&action=edit&section=5)]
 
-[Untitled](https://www.notion.so/5ccc73cc1b674b2598004fa9796628db)
+* CREATE		
+* LAST	P31	Q4117139
+* LAST	Len	"Nombre de la base de datos"
+* LAST	Den	"Descripción de la base de datos"
+* LAST	P856	"url"
+* LAST	P1343	Elemento de la fuente por ejemplo Q110577062 (NAR dbs)
 
 ### **Idioma[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&veaction=edit&section=6) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&action=edit&section=6)]**
 
@@ -62,11 +67,12 @@ Dado que nuestro equipo habla español promovemos que además de generar el elem
 
 Cada recurso debe corresponder a alguna de estas categorías:
 
-[Untitled](https://www.notion.so/fdf8027367bf4882b6907efed70a9188)
+* https://www.wikidata.org/wiki/Q1916557	medical database - Wikidata
 
 Además puede ser de alguna de las siguientes subcategorías:
 
-[Untitled](https://www.notion.so/f7b846ed2dd04435b39d2c3e6e936721)
+* https://www.wikidata.org/wiki/Q1789476	bibliographic database - Wikidata
+* https://www.wikidata.org/wiki/Q24577212	citizen science project - Wikidata
 
 ### **Web oficial[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&veaction=edit&section=8) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias/%C2%BFC%C3%B3mo_contribuir%3F&action=edit&section=8)]**
 
