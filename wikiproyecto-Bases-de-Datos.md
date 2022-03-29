@@ -88,25 +88,25 @@ Estos son algunos ejemplos de registros de bases de datos de biociencias en wiki
 
 ### **Elementos principales[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=8) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=8)]**
 
-https://www.wikidata.org/wiki/Q1916557	medical database
-https://www.wikidata.org/wiki/Q5570651	global species database
-https://www.wikidata.org/wiki/Q1789476	bibliographic database
-https://www.wikidata.org/wiki/Q7689673	taxonomic database
-https://www.wikidata.org/wiki/Q2881060	chemical database
-https://www.wikidata.org/wiki/Q28208970	model organism database
-https://www.wikidata.org/wiki/Q24577212	citizen science project
+* https://www.wikidata.org/wiki/Q1916557	medical database
+* https://www.wikidata.org/wiki/Q5570651	global species database
+* https://www.wikidata.org/wiki/Q1789476	bibliographic database
+* https://www.wikidata.org/wiki/Q7689673	taxonomic database
+* https://www.wikidata.org/wiki/Q2881060	chemical database
+* https://www.wikidata.org/wiki/Q28208970	model organism database
+* https://www.wikidata.org/wiki/Q24577212	citizen science project
 
 ### **Descrito en catálogos, plataformas o bases de datos de calidad[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=9) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=9)]**
 
 Existen varias fuentes para localizar bases de datos de biocienicencias de calidad que serán usadas como referencias.
 
-https://www.wikidata.org/wiki/Q110577062	The NAR online Molecular Biology Database Collection
-https://www.wikidata.org/wiki/Q23876293	SciCrunch
-https://www.wikidata.org/wiki/Q18393912	Registry of Research Data Repositories
+* https://www.wikidata.org/wiki/Q110577062	The NAR online Molecular Biology Database Collection
+* https://www.wikidata.org/wiki/Q23876293	SciCrunch
+* https://www.wikidata.org/wiki/Q18393912	Registry of Research Data Repositories
 
 ### **Identificadores[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=10) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=10)]**
 
-Q16335166	Identifiers.org Registry
+* Q16335166	Identifiers.org Registry
 
 ### **Otros elementos[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=11) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=11)]**
 
@@ -118,52 +118,52 @@ Q16335166	Identifiers.org Registry
 
 - Estas son algunas de las propiedades que se usan para describir a las bases de datos
 
-Property:P1813	short name
-Property:P856	official website
-Property:P577	publication date
-Property:P571	inception
-Property:P2699	URL
-Property:P17	country
-Property:P144	based on
-Property:P275	copyright license
-Property:P6216	copyright status
-Property:P126	maintained by
-Property:P1343	described by source
-Property:P361	part of
-Property:P921	main subject
-Property:P101	field of work
-Property:P98	editor
-Property:P7228	access restriction status
-Property:P1019	web feed URL
-Property:P1889	different from
-Property:P6269	API endpoint
-Property:P2671	Google Knowledge Graph ID
-Property:P407	language of work or name
-Property:P1687	Wikidata property
-Property:P112	founded by
-Property:P136	genre
-Property:P2002	Twitter username
-Property:P4876	Number of records
+* Property:P1813	short name
+* Property:P856	official website
+* Property:P577	publication date
+* Property:P571	inception
+* Property:P2699	URL
+* Property:P17	country
+* Property:P144	based on
+* Property:P275	copyright license
+* Property:P6216	copyright status
+* Property:P126	maintained by
+* Property:P1343	described by source
+* Property:P361	part of
+* Property:P921	main subject
+* Property:P101	field of work
+* Property:P98	editor
+* Property:P7228	access restriction status
+* Property:P1019	web feed URL
+* Property:P1889	different from
+* Property:P6269	API endpoint
+* Property:P2671	Google Knowledge Graph ID
+* Property:P407	language of work or name
+* Property:P1687	Wikidata property
+* Property:P112	founded by
+* Property:P136	genre
+* Property:P2002	Twitter username
+* Property:P4876	Number of records
 
 Algunos identificadores para estos elementos son los siguientes:
 
-Property:P646	Freebase ID
-Property:P8605	Linked Open Data Cloud identifier
-Property:P2671	Google Knowledge Graph ID
+* Property:P646	Freebase ID
+* Property:P8605	Linked Open Data Cloud identifier
+* Property:P2671	Google Knowledge Graph ID
 
 ### **Otras propiedades[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=14) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=14)]**
 
-Property:P195	collection
-Property:P248	stated in
-Property:P400	platform
-Property:P457	foundational text
-Property:P921	main subject
-Property:P1019	web feed URL
-Property:P1640	curator
-Property:P2647	source of material
-Property:P2701	file format
-Property:P944	Code of nomenclature
-Property:P1163	media type
+* Property:P195	collection
+* Property:P248	stated in
+* Property:P400	platform
+* Property:P457	foundational text
+* Property:P921	main subject
+* Property:P1019	web feed URL
+* Property:P1640	curator
+* Property:P2647	source of material
+* Property:P2701	file format
+* Property:P944	Code of nomenclature
+* Property:P1163	media type
 
 ## Consultas[[editar](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&veaction=edit&section=15) | [editar código](https://www.wikidata.org/w/index.php?title=Wikidata:Bases_de_Datos_Biociencias&action=edit&section=15)]
 
